@@ -32333,7 +32333,28 @@
       "transliteration": "Bom dia, komo vai tuddu?",
       "category": "Greetings",
       "generated_at": "2026-11-28T21:03:26.572198"
+    },
+    {
+      "english": "Sorry, I didn’t mean to bother you.",
+      "portuguese": "Desculpa, não era minha intenção te incomodar.",
+      "transliteration": "De-SCUL-pa, nao e-ra mi-nha in-ten-sao te in-como-DAR.",
+      "category": "Apologizing",
+      "generated_at": "2026-11-29T00:46:24.355285"
+    },
+    {
+      "english": "Sorry, I got it wrong.",
+      "portuguese": "Desculpa, eu entendi errado.",
+      "transliteration": "De-SCUL-pa, eu en-TEN-di e-RRA-do.",
+      "category": "Apologizing",
+      "generated_at": "2026-11-29T00:46:24.355303"
+    },
+    {
+      "english": "Sorry about that mistake.",
+      "portuguese": "Desculpa por esse erro.",
+      "transliteration": "De-SCUL-pa por es-se E-ro.",
+      "category": "Apologizing",
+      "generated_at": "2026-11-29T00:46:24.355304"
     }
   ],
-  "last_updated": "2026-11-28T21:03:26.572200"
+  "last_updated": "2026-11-29T00:46:24.355305"
 }
