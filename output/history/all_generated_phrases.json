@@ -32375,7 +32375,28 @@
       "transliteration": "Quê-ro um la-tee, por fa-vor.",
       "category": "Coffee Shop",
       "generated_at": "2026-11-29T16:19:37.116773"
+    },
+    {
+      "english": "Hi! Where is the train station?",
+      "portuguese": "Oi, onde fica a estação de trem?",
+      "transliteration": "Oi, onde fica a estacão de trem?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T21:23:48.807266"
+    },
+    {
+      "english": "Excuse me, how much is this?",
+      "portuguese": "Com licença, quanto custa isso?",
+      "transliteration": "Com licença, quanto custa isso?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T21:23:48.807281"
+    },
+    {
+      "english": "Is there a pharmacy near here?",
+      "portuguese": "Tem farmácia perto daqui?",
+      "transliteration": "Tem farmácia perto daqui?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T21:23:48.807283"
     }
   ],
-  "last_updated": "2026-11-29T16:19:37.116774"
+  "last_updated": "2026-11-29T21:23:48.807285"
 }
