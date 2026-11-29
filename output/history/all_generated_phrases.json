@@ -32354,7 +32354,28 @@
       "transliteration": "De-SCUL-pa por es-se E-ro.",
       "category": "Apologizing",
       "generated_at": "2026-11-29T00:46:24.355304"
+    },
+    {
+      "english": "Hi, can I get a coffee?",
+      "portuguese": "Oi, posso pegar um café?",
+      "transliteration": "Oi, pos-so pe-gar um ca-feh?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-29T16:19:37.116755"
+    },
+    {
+      "english": "What do you recommend today?",
+      "portuguese": "O que você recomenda hoje?",
+      "transliteration": "O que você re-co-men-da ho-je?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-29T16:19:37.116771"
+    },
+    {
+      "english": "I’ll take a latte, please.",
+      "portuguese": "Quero um latte, por favor.",
+      "transliteration": "Quê-ro um la-tee, por fa-vor.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-11-29T16:19:37.116773"
     }
   ],
-  "last_updated": "2026-11-29T00:46:24.355305"
+  "last_updated": "2026-11-29T16:19:37.116774"
 }
