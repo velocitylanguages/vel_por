@@ -32396,7 +32396,28 @@
       "transliteration": "Tem farmácia perto daqui?",
       "category": "Travel",
       "generated_at": "2026-11-29T21:23:48.807283"
+    },
+    {
+      "english": "Hi, how's it going today?",
+      "portuguese": "Oi, como vai hoje?",
+      "transliteration": "Oi, como vai hoje?",
+      "category": "Small Talk",
+      "generated_at": "2026-11-30T01:30:51.998675"
+    },
+    {
+      "english": "Pretty good, thanks, and you?",
+      "portuguese": "Bem legal, obrigado, e você?",
+      "transliteration": "Bem legal, obrigado, e você?",
+      "category": "Small Talk",
+      "generated_at": "2026-11-30T01:30:51.998691"
+    },
+    {
+      "english": "What are you up to right now?",
+      "portuguese": "O que você tá fazendo agora?",
+      "transliteration": "O que você tá fazendo agora?",
+      "category": "Small Talk",
+      "generated_at": "2026-11-30T01:30:51.998692"
     }
   ],
-  "last_updated": "2026-11-29T21:23:48.807285"
+  "last_updated": "2026-11-30T01:30:51.998694"
 }
