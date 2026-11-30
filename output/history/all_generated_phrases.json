@@ -32417,7 +32417,28 @@
       "transliteration": "O que você tá fazendo agora?",
       "category": "Small Talk",
       "generated_at": "2026-11-30T01:30:51.998692"
+    },
+    {
+      "english": "What time does class start?",
+      "portuguese": "A que horas começa a aula?",
+      "transliteration": "A ki horas kómeça a aula",
+      "category": "School",
+      "generated_at": "2026-11-30T20:20:03.406897"
+    },
+    {
+      "english": "I’m looking for my classroom.",
+      "portuguese": "Estou procurando minha sala.",
+      "transliteration": "Estou procurandu miña sala",
+      "category": "School",
+      "generated_at": "2026-11-30T20:20:03.406913"
+    },
+    {
+      "english": "Do we have homework today?",
+      "portuguese": "Tem dever de casa hoje?",
+      "transliteration": "Tem dever de kasa hoje",
+      "category": "School",
+      "generated_at": "2026-11-30T20:20:03.406915"
     }
   ],
-  "last_updated": "2026-11-30T01:30:51.998694"
+  "last_updated": "2026-11-30T20:20:03.406917"
 }
