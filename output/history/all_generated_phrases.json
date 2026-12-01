@@ -32459,7 +32459,28 @@
       "transliteration": "Fa(z) ho-je, não dei-xa pra de-po-is.",
       "category": "Perseverance",
       "generated_at": "2026-12-01T04:00:23.344664"
+    },
+    {
+      "english": "It’s hot today, isn’t it?",
+      "portuguese": "Está quente hoje, hein?",
+      "transliteration": "Esh-tá quen-tchi hoy-gee, en-y?",
+      "category": "Weather",
+      "generated_at": "2026-12-01T09:02:09.922412"
+    },
+    {
+      "english": "The sky looks cloudy, so watch out.",
+      "portuguese": "O céu tá nublado, melhor ter cuidado.",
+      "transliteration": "O seh-oo tá noo-ba-doo, me-lyor tehr ka-ree-doo.",
+      "category": "Weather",
+      "generated_at": "2026-12-01T09:02:09.922427"
+    },
+    {
+      "english": "I think it’s going to rain later.",
+      "portuguese": "Acho que vai chover mais tarde.",
+      "transliteration": "A-shoo key vai sho-ver my-ees tar-dee.",
+      "category": "Weather",
+      "generated_at": "2026-12-01T09:02:09.922429"
     }
   ],
-  "last_updated": "2026-12-01T04:00:23.344666"
+  "last_updated": "2026-12-01T09:02:09.922431"
 }
