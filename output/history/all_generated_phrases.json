@@ -32438,7 +32438,28 @@
       "transliteration": "Tem dever de kasa hoje",
       "category": "School",
       "generated_at": "2026-11-30T20:20:03.406915"
+    },
+    {
+      "english": "Keep going, even when it’s messy.",
+      "portuguese": "Continua, mesmo quando está uma bagunça.",
+      "transliteration": "Conti-nua, mes-mo quan-do es-ta u-ma ba-gu-nça.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T04:00:23.344641"
+    },
+    {
+      "english": "Take a breath, then start again.",
+      "portuguese": "Respira e começa de novo.",
+      "transliteration": "Res-pi-ra e co-me-ça de no-vo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T04:00:23.344662"
+    },
+    {
+      "english": "Do it today, not someday.",
+      "portuguese": "Faz hoje, não deixa pra depois.",
+      "transliteration": "Fa(z) ho-je, não dei-xa pra de-po-is.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T04:00:23.344664"
     }
   ],
-  "last_updated": "2026-11-30T20:20:03.406917"
+  "last_updated": "2026-12-01T04:00:23.344666"
 }
