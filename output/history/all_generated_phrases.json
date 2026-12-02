@@ -32480,7 +32480,28 @@
       "transliteration": "A-shoo key vai sho-ver my-ees tar-dee.",
       "category": "Weather",
       "generated_at": "2026-12-01T09:02:09.922429"
+    },
+    {
+      "english": "I wake up at seven every day.",
+      "portuguese": "Eu acordo às sete, todo dia.",
+      "transliteration": "Eu a-cór-do ash se-te, to-do di-a.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T04:34:23.578356"
+    },
+    {
+      "english": "I wash my face, then I brush teeth.",
+      "portuguese": "Lavo o rosto, depois escovo os dentes.",
+      "transliteration": "La-vo o ros-to, de-po-is es-co-vo os den-tes.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T04:34:23.578369"
+    },
+    {
+      "english": "I take a quick shower before breakfast.",
+      "portuguese": "Tomo banho rápido, antes do café.",
+      "transliteration": "To-mo ba-nho rá-pi-do, an-tes do ca-fê.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T04:34:23.578370"
     }
   ],
-  "last_updated": "2026-12-01T09:02:09.922431"
+  "last_updated": "2026-12-02T04:34:23.578373"
 }
