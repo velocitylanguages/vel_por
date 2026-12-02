@@ -32501,7 +32501,28 @@
       "transliteration": "To-mo ba-nho rá-pi-do, an-tes do ca-fê.",
       "category": "Daily Routine",
       "generated_at": "2026-12-02T04:34:23.578370"
+    },
+    {
+      "english": "I'm hungry, let's grab something.",
+      "portuguese": "Tô com fome, vamos comer qualquer coisa.",
+      "transliteration": "To com fome, vamos comer qualquer coisa.",
+      "category": "Food",
+      "generated_at": "2026-12-02T11:54:18.364390"
+    },
+    {
+      "english": "Do you want to share a dessert?",
+      "portuguese": "Você quer dividir a sobremesa?",
+      "transliteration": "Voce quer dividir a sobremesa?",
+      "category": "Food",
+      "generated_at": "2026-12-02T11:54:18.364404"
+    },
+    {
+      "english": "This is delicious, wow.",
+      "portuguese": "Isso tá uma delícia, nossa!",
+      "transliteration": "Isso ta uma delicia, nossa!",
+      "category": "Food",
+      "generated_at": "2026-12-02T11:54:18.364406"
     }
   ],
-  "last_updated": "2026-12-02T04:34:23.578373"
+  "last_updated": "2026-12-02T11:54:18.364408"
 }
