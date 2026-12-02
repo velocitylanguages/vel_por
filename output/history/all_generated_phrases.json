@@ -32522,7 +32522,28 @@
       "transliteration": "Isso ta uma delicia, nossa!",
       "category": "Food",
       "generated_at": "2026-12-02T11:54:18.364406"
+    },
+    {
+      "english": "Hi, family, how are you?",
+      "portuguese": "Oi, família, como vocês estão?",
+      "transliteration": "Oi, fa-MÍ-lia, komo vo-sês es-TÃO?",
+      "category": "Family",
+      "generated_at": "2026-12-02T15:47:49.447921"
+    },
+    {
+      "english": "Mom, I’m coming home now.",
+      "portuguese": "Mãe, já estou indo pra casa.",
+      "transliteration": "MÃE, já es-TOU in-do pra KA-sa.",
+      "category": "Family",
+      "generated_at": "2026-12-02T15:47:49.447933"
+    },
+    {
+      "english": "Dad, I need help, please.",
+      "portuguese": "Pai, preciso de ajuda, por favor.",
+      "transliteration": "PAI, pre-ci-so de A-U-da, por fa-VOR.",
+      "category": "Family",
+      "generated_at": "2026-12-02T15:47:49.447935"
     }
   ],
-  "last_updated": "2026-12-02T11:54:18.364408"
+  "last_updated": "2026-12-02T15:47:49.447937"
 }
