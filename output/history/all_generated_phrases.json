@@ -32543,7 +32543,28 @@
       "transliteration": "PAI, pre-ci-so de A-U-da, por fa-VOR.",
       "category": "Family",
       "generated_at": "2026-12-02T15:47:49.447935"
+    },
+    {
+      "english": "Good morning, how are you today?",
+      "portuguese": "Bom dia, tudo bem com você?",
+      "transliteration": "Bom jee, tudo bem coom vo-si?",
+      "category": "Work",
+      "generated_at": "2026-12-03T09:07:13.662590"
+    },
+    {
+      "english": "Hi! Long time no see.",
+      "portuguese": "Oi! Faz tempo que não te vejo.",
+      "transliteration": "Oi! Faz tempo kee nao te veo",
+      "category": "Work",
+      "generated_at": "2026-12-03T09:07:13.662603"
+    },
+    {
+      "english": "I’m doing well, thanks.",
+      "portuguese": "Tô bem, obrigado.",
+      "transliteration": "To bem, o-bree-gah-do",
+      "category": "Work",
+      "generated_at": "2026-12-03T09:07:13.662605"
     }
   ],
-  "last_updated": "2026-12-02T15:47:49.447937"
+  "last_updated": "2026-12-03T09:07:13.662607"
 }
