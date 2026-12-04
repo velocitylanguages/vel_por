@@ -32606,7 +32606,28 @@
       "transliteration": "A gen-te re-sol-ve is-so jun-tu",
       "category": "Friendship",
       "generated_at": "2026-12-03T20:29:09.117804"
+    },
+    {
+      "english": "I’m happy, really happy today.",
+      "portuguese": "Estou feliz, de verdade hoje.",
+      "transliteration": "E-stou fe-liz, de ver-da-de hoje.",
+      "category": "Emotions",
+      "generated_at": "2026-12-04T16:00:49.706421"
+    },
+    {
+      "english": "I’m feeling great right now.",
+      "portuguese": "Agora eu estou ótimo.",
+      "transliteration": "A-go-ra eu es-tou ó-timo.",
+      "category": "Emotions",
+      "generated_at": "2026-12-04T16:00:49.706440"
+    },
+    {
+      "english": "I’m a bit nervous before meetings.",
+      "portuguese": "Estou meio nervoso antes das reuniões.",
+      "transliteration": "E-stou mei-o ner-vo-so an-tes das re-u-niões.",
+      "category": "Emotions",
+      "generated_at": "2026-12-04T16:00:49.706441"
     }
   ],
-  "last_updated": "2026-12-03T20:29:09.117806"
+  "last_updated": "2026-12-04T16:00:49.706444"
 }
