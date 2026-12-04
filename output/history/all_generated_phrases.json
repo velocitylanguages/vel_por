@@ -32627,7 +32627,28 @@
       "transliteration": "E-stou mei-o ner-vo-so an-tes das re-u-niões.",
       "category": "Emotions",
       "generated_at": "2026-12-04T16:00:49.706441"
+    },
+    {
+      "english": "Keep going, você está quase lá.",
+      "portuguese": "Continua, você está quase lá.",
+      "transliteration": "Kuun-TEE-ya, vo-sé es-TÁ KUAsi LÁ",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T21:32:11.901433"
+    },
+    {
+      "english": "Don’t stop, cada dia conta.",
+      "portuguese": "Não para, cada dia conta.",
+      "transliteration": "Nau PARA, KA-da JEE-a KON-ta",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T21:32:11.901447"
+    },
+    {
+      "english": "Make a mistake, learn fast.",
+      "portuguese": "Errou? Aprende rápido.",
+      "transliteration": "Eh-ROU? APREN-de RA-pi-do",
+      "category": "Motivation",
+      "generated_at": "2026-12-04T21:32:11.901449"
     }
   ],
-  "last_updated": "2026-12-04T16:00:49.706444"
+  "last_updated": "2026-12-04T21:32:11.901451"
 }
