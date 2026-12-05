@@ -32690,7 +32690,28 @@
       "transliteration": "Min-yas ma-ôns tre-meem, mas eu res-PON-do.",
       "category": "Courage",
       "generated_at": "2026-12-05T16:25:39.669598"
+    },
+    {
+      "english": "Go straight, then turn right.",
+      "portuguese": "Vai em frente, depois vira à direita.",
+      "transliteration": "Vai em FREN-te, de-pois VI-ra à DI-rei-ta.",
+      "category": "Directions",
+      "generated_at": "2026-12-05T21:22:06.869909"
+    },
+    {
+      "english": "Turn left at the next corner.",
+      "portuguese": "Vira à esquerda na próxima esquina.",
+      "transliteration": "VI-ra à es-QUER-da na PRÓ-xi-ma es-QUI-na.",
+      "category": "Directions",
+      "generated_at": "2026-12-05T21:22:06.869928"
+    },
+    {
+      "english": "Take the first street on your right.",
+      "portuguese": "Pega a primeira rua à direita.",
+      "transliteration": "PE-ga a PRI-mei-ra RUA à DI-rei-ta.",
+      "category": "Directions",
+      "generated_at": "2026-12-05T21:22:06.869929"
     }
   ],
-  "last_updated": "2026-12-05T16:25:39.669599"
+  "last_updated": "2026-12-05T21:22:06.869931"
 }
