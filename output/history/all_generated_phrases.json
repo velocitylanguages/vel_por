@@ -32795,7 +32795,28 @@
       "transliteration": "A-go-ra, eu só es-tou a-qui.",
       "category": "Inner Peace",
       "generated_at": "2026-12-07T01:23:18.130321"
+    },
+    {
+      "english": "Hi, table for two, please.",
+      "portuguese": "Oi, uma mesa para dois, por favor.",
+      "transliteration": "Oi, uma mesa para dois, por favor.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T20:51:12.801755"
+    },
+    {
+      "english": "Can I see the menu, please?",
+      "portuguese": "Pode me mostrar o cardápio, por favor?",
+      "transliteration": "Pode me mostrar o cardápio, por favor?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T20:51:12.801772"
+    },
+    {
+      "english": "I'm allergic to peanuts.",
+      "portuguese": "Tenho alergia a amendoim.",
+      "transliteration": "Tenho alergia a amendoim.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T20:51:12.801774"
     }
   ],
-  "last_updated": "2026-12-07T01:23:18.130322"
+  "last_updated": "2026-12-07T20:51:12.801775"
 }
