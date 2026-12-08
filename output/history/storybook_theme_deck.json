@@ -1,6 +1,5 @@
 {
   "deck": [
-    "forest",
     "cobalt",
     "berry",
     "rose",
@@ -13,14 +12,14 @@
     "grape"
   ],
   "recent": [
-    "cobalt",
     "citrus",
     "rose",
     "forest",
     "berry",
     "sunset",
     "mango",
-    "teal"
+    "teal",
+    "forest"
   ],
-  "updated": "2026-12-08T03:03:43.030711"
+  "updated": "2026-12-08T06:30:58.639065"
 }

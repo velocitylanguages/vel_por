@@ -32837,7 +32837,28 @@
       "transliteration": "É só al-guns nu-me-ru-s.",
       "category": "Numbers",
       "generated_at": "2026-12-08T03:03:56.713931"
+    },
+    {
+      "english": "Breathe, and answer with confidence.",
+      "portuguese": "Respire e responda com confiança.",
+      "transliteration": "Res-Pi-re e res-PON-da com con-Fi-an-ça",
+      "category": "Success",
+      "generated_at": "2026-12-08T06:31:06.109044"
+    },
+    {
+      "english": "It’s okay, mistakes teach fast.",
+      "portuguese": "Tudo bem, erro ensina rápido.",
+      "transliteration": "Tu-do BEM, e-rro en-si-na RÁ-pi-do",
+      "category": "Success",
+      "generated_at": "2026-12-08T06:31:06.109062"
+    },
+    {
+      "english": "Start before you feel ready.",
+      "portuguese": "Comece antes de se sentir pronto.",
+      "transliteration": "CO-me-ce an-tes de se sen-TIR pron-to",
+      "category": "Success",
+      "generated_at": "2026-12-08T06:31:06.109064"
     }
   ],
-  "last_updated": "2026-12-08T03:03:56.713933"
+  "last_updated": "2026-12-08T06:31:06.109065"
 }
