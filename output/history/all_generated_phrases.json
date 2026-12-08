@@ -32816,7 +32816,28 @@
       "transliteration": "Tenho alergia a amendoim.",
       "category": "Restaurant",
       "generated_at": "2026-12-07T20:51:12.801774"
+    },
+    {
+      "english": "I’ll call you later, okay?",
+      "portuguese": "Ligo para você mais tarde, tá?",
+      "transliteration": "Li-guu pa-ra vo-se ma-i-tar-je, ta-í?",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T03:03:56.713912"
+    },
+    {
+      "english": "Your number, please.",
+      "portuguese": "Qual é o seu número?",
+      "transliteration": "Kual é o seu nu-me-ru?",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T03:03:56.713929"
+    },
+    {
+      "english": "It’s just a few digits.",
+      "portuguese": "É só alguns números.",
+      "transliteration": "É só al-guns nu-me-ru-s.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T03:03:56.713931"
     }
   ],
-  "last_updated": "2026-12-07T20:51:12.801775"
+  "last_updated": "2026-12-08T03:03:56.713933"
 }
