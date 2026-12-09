@@ -32900,7 +32900,28 @@
       "transliteration": "Tá ke-o-ho pron-to, so te-nha pa-ci-en-sia",
       "category": "Patience",
       "generated_at": "2026-12-09T00:11:49.308060"
+    },
+    {
+      "english": "Hi! How’s it going today?",
+      "portuguese": "Oi, tudo bem por aí hoje?",
+      "transliteration": "Oi, tudo bem por ai hoje?",
+      "category": "Introductions",
+      "generated_at": "2026-12-09T04:13:14.651218"
+    },
+    {
+      "english": "Hey, what’s up?",
+      "portuguese": "Ei, tudo certo por aí?",
+      "transliteration": "Ei, tudo certo por ai?",
+      "category": "Introductions",
+      "generated_at": "2026-12-09T04:13:14.651231"
+    },
+    {
+      "english": "Nice to meet you, I’m Alex.",
+      "portuguese": "Prazer em conhecer, eu sou o Alex.",
+      "transliteration": "Prazer em conhecer, eu sou o Alex.",
+      "category": "Introductions",
+      "generated_at": "2026-12-09T04:13:14.651233"
     }
   ],
-  "last_updated": "2026-12-09T00:11:49.308063"
+  "last_updated": "2026-12-09T04:13:14.651235"
 }
