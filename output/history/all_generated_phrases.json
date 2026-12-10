@@ -32942,7 +32942,28 @@
       "transliteration": "Repsi, koncentra, faz a proksima.",
       "category": "Strength",
       "generated_at": "2026-12-09T22:31:02.762214"
+    },
+    {
+      "english": "Breathe in, and let it pass.",
+      "portuguese": "Respire fundo, e deixa passar.",
+      "transliteration": "Heispira foon-doo, e deisha pass-ar.",
+      "category": "Purpose",
+      "generated_at": "2026-12-10T04:19:28.875008"
+    },
+    {
+      "english": "I’ll drink water, then carry on.",
+      "portuguese": "Vou beber água, e sigo em frente.",
+      "transliteration": "Voo be-ber ah-goo, e see-goo em fren-te.",
+      "category": "Purpose",
+      "generated_at": "2026-12-10T04:19:28.875025"
+    },
+    {
+      "english": "I’ll start now, no pressure.",
+      "portuguese": "Começo agora, sem pressão.",
+      "transliteration": "Come-soh ah-goo-ra, sem pre-ssao.",
+      "category": "Purpose",
+      "generated_at": "2026-12-10T04:19:28.875027"
     }
   ],
-  "last_updated": "2026-12-09T22:31:02.762216"
+  "last_updated": "2026-12-10T04:19:28.875029"
 }
