@@ -32963,7 +32963,28 @@
       "transliteration": "Come-soh ah-goo-ra, sem pre-ssao.",
       "category": "Purpose",
       "generated_at": "2026-12-10T04:19:28.875027"
+    },
+    {
+      "english": "Thank you, that was really considerate.",
+      "portuguese": "Obrigada, foi bem considerado.",
+      "transliteration": "OBRI-gada, foi bem con-SEI-dou-do",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T08:27:43.652157"
+    },
+    {
+      "english": "Here you go, take your time.",
+      "portuguese": "Toma, fica à vontade.",
+      "transliteration": "TO-ma, FEE-ka a VAON-ta-de",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T08:27:43.652171"
+    },
+    {
+      "english": "No problem, we’ll figure it out.",
+      "portuguese": "Sem problema, a gente resolve.",
+      "transliteration": "Sem PRO-ble-ma, a JEN-chi re-SOL-vi",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T08:27:43.652172"
     }
   ],
-  "last_updated": "2026-12-10T04:19:28.875029"
+  "last_updated": "2026-12-10T08:27:43.652173"
 }
