@@ -33005,7 +33005,28 @@
       "transliteration": "Você está okupadu agora?",
       "category": "Small Talk",
       "generated_at": "2026-12-11T00:16:37.801157"
+    },
+    {
+      "english": "I’m here, I’ll keep going.",
+      "portuguese": "Estou aqui, vou continuar.",
+      "transliteration": "Es-TOU A-qui, vou con-TI-nuar",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:41:56.110296"
+    },
+    {
+      "english": "Take your time, I can follow.",
+      "portuguese": "Vai com calma, eu acompanho.",
+      "transliteration": "Vai com CAL-ma, eu a-com-PAN-ho",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:41:56.110307"
+    },
+    {
+      "english": "I can start again, no problem.",
+      "portuguese": "Posso recomeçar, sem problema.",
+      "transliteration": "PO-so re-co-me-CAR, sem PRO-ble-ma",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T06:41:56.110308"
     }
   ],
-  "last_updated": "2026-12-11T00:16:37.801158"
+  "last_updated": "2026-12-11T06:41:56.110309"
 }
