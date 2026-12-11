@@ -32984,7 +32984,28 @@
       "transliteration": "Sem PRO-ble-ma, a JEN-chi re-SOL-vi",
       "category": "Kindness",
       "generated_at": "2026-12-10T08:27:43.652172"
+    },
+    {
+      "english": "How’s your day going so far?",
+      "portuguese": "Como está o seu dia, até agora?",
+      "transliteration": "Komoo está o seu dia, até agorá?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-11T00:16:37.801141"
+    },
+    {
+      "english": "What’s the plan for today?",
+      "portuguese": "E a sua programação para hoje?",
+      "transliteration": "E a sua programasaun pra hoji?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-11T00:16:37.801156"
+    },
+    {
+      "english": "Are you busy right now?",
+      "portuguese": "Você está ocupado agora?",
+      "transliteration": "Você está okupadu agora?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-11T00:16:37.801157"
     }
   ],
-  "last_updated": "2026-12-10T08:27:43.652173"
+  "last_updated": "2026-12-11T00:16:37.801158"
 }
