@@ -33026,7 +33026,28 @@
       "transliteration": "PO-so re-co-me-CAR, sem PRO-ble-ma",
       "category": "Confidence",
       "generated_at": "2026-12-11T06:41:56.110308"
+    },
+    {
+      "english": "Good morning, can I order now?",
+      "portuguese": "Bom dia, posso pedir agora?",
+      "transliteration": "Bom dia, poshu pedir agora?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-11T09:49:55.722281"
+    },
+    {
+      "english": "I'd like something sweet, please.",
+      "portuguese": "Queria algo doce, por favor.",
+      "transliteration": "Queria algo doce, por favor",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-11T09:49:55.722295"
+    },
+    {
+      "english": "Do you have soy milk?",
+      "portuguese": "Vocês têm leite de soja?",
+      "transliteration": "Vocês têm leite de soja?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-11T09:49:55.722296"
     }
   ],
-  "last_updated": "2026-12-11T06:41:56.110309"
+  "last_updated": "2026-12-11T09:49:55.722297"
 }
