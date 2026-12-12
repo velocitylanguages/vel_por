@@ -33089,7 +33089,28 @@
       "transliteration": "A tuA VOZ, fica coMigo o Dya ToDO",
       "category": "Love",
       "generated_at": "2026-12-12T06:38:56.135091"
+    },
+    {
+      "english": "I’ll take the grilled chicken, please.",
+      "portuguese": "Eu vou querer frango grelhado, por favor.",
+      "transliteration": "Eu voh keh-ree frangoo grel-yah-doo, por fah-vohr",
+      "category": "Food",
+      "generated_at": "2026-12-12T10:14:32.744703"
+    },
+    {
+      "english": "Can we get the soup to start?",
+      "portuguese": "A gente pode pedir a sopa primeiro?",
+      "transliteration": "Ah jen-chee poh-dee peh-deer ah soh-pah pre-mey-roo",
+      "category": "Food",
+      "generated_at": "2026-12-12T10:14:32.744719"
+    },
+    {
+      "english": "This coffee tastes like heaven.",
+      "portuguese": "Esse café está com gosto de céu.",
+      "transliteration": "Es-seh kah-fay eh-sta kom gos-too je sehl",
+      "category": "Food",
+      "generated_at": "2026-12-12T10:14:32.744720"
     }
   ],
-  "last_updated": "2026-12-12T06:38:56.135095"
+  "last_updated": "2026-12-12T10:14:32.744722"
 }
