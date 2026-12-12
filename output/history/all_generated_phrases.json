@@ -33110,7 +33110,28 @@
       "transliteration": "Es-seh kah-fay eh-sta kom gos-too je sehl",
       "category": "Food",
       "generated_at": "2026-12-12T10:14:32.744720"
+    },
+    {
+      "english": "It’s really windy outside, be careful.",
+      "portuguese": "Está mesmo ventoso lá fora, cuidado.",
+      "transliteration": "Estái mesmo ventôso lá fora, cuida-do.",
+      "category": "Weather",
+      "generated_at": "2026-12-12T23:10:10.626281"
+    },
+    {
+      "english": "The weather is turning nasty.",
+      "portuguese": "O tempo está ficando ruim.",
+      "transliteration": "O tem-po está fi-can-do ru-im.",
+      "category": "Weather",
+      "generated_at": "2026-12-12T23:10:10.626293"
+    },
+    {
+      "english": "Looks like it might snow soon.",
+      "portuguese": "Parece que vai nevar logo.",
+      "transliteration": "Pare-ce que vai ne-var lo-go.",
+      "category": "Weather",
+      "generated_at": "2026-12-12T23:10:10.626295"
     }
   ],
-  "last_updated": "2026-12-12T10:14:32.744722"
+  "last_updated": "2026-12-12T23:10:10.626297"
 }
