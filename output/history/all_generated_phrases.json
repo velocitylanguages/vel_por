@@ -33152,7 +33152,28 @@
       "transliteration": "ProfesOR, eu não entendi essa parte.",
       "category": "School",
       "generated_at": "2026-12-13T05:18:17.373521"
+    },
+    {
+      "english": "See you later, I’ll call you.",
+      "portuguese": "Até mais, eu te ligo.",
+      "transliteration": "Até mais, eu te ligo.",
+      "category": "Time",
+      "generated_at": "2026-12-13T08:03:32.281878"
+    },
+    {
+      "english": "I’m late, sorry, I rushed.",
+      "portuguese": "Cheguei atrasado, desculpa, vim correndo.",
+      "transliteration": "Cheguei atrasado, desculpa, vim correndo.",
+      "category": "Time",
+      "generated_at": "2026-12-13T08:03:32.281894"
+    },
+    {
+      "english": "It’s already late, let’s go.",
+      "portuguese": "Já está tarde, vamos embora.",
+      "transliteration": "Já está tarde, vamos embora.",
+      "category": "Time",
+      "generated_at": "2026-12-13T08:03:32.281896"
     }
   ],
-  "last_updated": "2026-12-13T05:18:17.373523"
+  "last_updated": "2026-12-13T08:03:32.281897"
 }
