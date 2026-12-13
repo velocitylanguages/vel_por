@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Emotions",
     "Motivation",
     "Creativity",
     "Courage",
@@ -26,7 +25,8 @@
     "Inspiration",
     "Love",
     "Food",
-    "Weather"
+    "Weather",
+    "School"
   ],
-  "last_updated": "2026-12-12T23:10:02.541175"
+  "last_updated": "2026-12-13T05:18:07.816656"
 }

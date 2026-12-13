@@ -33131,7 +33131,28 @@
       "transliteration": "Pare-ce que vai ne-var lo-go.",
       "category": "Weather",
       "generated_at": "2026-12-12T23:10:10.626295"
+    },
+    {
+      "english": "Where is the cafeteria, please?",
+      "portuguese": "Onde fica a cantina, por favor?",
+      "transliteration": "Onde fica a cantina, por favoar?",
+      "category": "School",
+      "generated_at": "2026-12-13T05:18:17.373505"
+    },
+    {
+      "english": "Can I use your pencil for a minute?",
+      "portuguese": "Posso pegar seu lápis por um minuto?",
+      "transliteration": "Posso pegar seu lapis por um minitu?",
+      "category": "School",
+      "generated_at": "2026-12-13T05:18:17.373520"
+    },
+    {
+      "english": "Teacher, I don’t understand this part.",
+      "portuguese": "Professor, eu não entendi essa parte.",
+      "transliteration": "ProfesOR, eu não entendi essa parte.",
+      "category": "School",
+      "generated_at": "2026-12-13T05:18:17.373521"
     }
   ],
-  "last_updated": "2026-12-12T23:10:10.626297"
+  "last_updated": "2026-12-13T05:18:17.373523"
 }
