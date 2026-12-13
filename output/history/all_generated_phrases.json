@@ -33173,7 +33173,28 @@
       "transliteration": "Já está tarde, vamos embora.",
       "category": "Time",
       "generated_at": "2026-12-13T08:03:32.281896"
+    },
+    {
+      "english": "Sorry, that was my mistake, really.",
+      "portuguese": "Desculpe, foi meu erro, de verdade.",
+      "transliteration": "De-scul-pe, foi meu e-ru, de ver-da-de.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T22:54:42.330957"
+    },
+    {
+      "english": "Sorry, I misunderstood you, my bad.",
+      "portuguese": "Desculpe, eu entendi errado, foi mal.",
+      "transliteration": "De-scul-pe, eu en-ten-di er-ra-do, foi mal.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T22:54:42.330969"
+    },
+    {
+      "english": "Sorry, I didn’t mean that.",
+      "portuguese": "Desculpe, eu não queria dizer isso.",
+      "transliteration": "De-scul-pe, eu não que-ria di-zer is-so.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T22:54:42.330971"
     }
   ],
-  "last_updated": "2026-12-13T08:03:32.281897"
+  "last_updated": "2026-12-13T22:54:42.330973"
 }
