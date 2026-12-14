@@ -33194,7 +33194,28 @@
       "transliteration": "De-scul-pe, eu não que-ria di-zer is-so.",
       "category": "Apologizing",
       "generated_at": "2026-12-13T22:54:42.330971"
+    },
+    {
+      "english": "Hi, guys, ready for dinner?",
+      "portuguese": "Oi, pessoal, vamos jantar já?",
+      "transliteration": "Oi, pes-soal, va-mos jan-tar já?",
+      "category": "Family",
+      "generated_at": "2026-12-14T04:29:03.578442"
+    },
+    {
+      "english": "Mom, can you pass me water?",
+      "portuguese": "Mãe, você pode me dar água?",
+      "transliteration": "Mãe, vo-cê po-de me dar á-gua?",
+      "category": "Family",
+      "generated_at": "2026-12-14T04:29:03.578460"
+    },
+    {
+      "english": "Dad, I found your keys, thanks!",
+      "portuguese": "Pai, encontrei suas chaves, valeu!",
+      "transliteration": "Pai, en-con-trei su-as cha-ves, va-lei!",
+      "category": "Family",
+      "generated_at": "2026-12-14T04:29:03.578462"
     }
   ],
-  "last_updated": "2026-12-13T22:54:42.330973"
+  "last_updated": "2026-12-14T04:29:03.578465"
 }
