@@ -33278,7 +33278,28 @@
       "transliteration": "Valeu por ser voçê sempre.",
       "category": "Friendship",
       "generated_at": "2026-12-15T10:54:43.934663"
+    },
+    {
+      "english": "Can I pay with card here, please?",
+      "portuguese": "Posso pagar com cartão, por favor?",
+      "transliteration": "Posso pagar com cartao, por favor?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T14:46:20.376449"
+    },
+    {
+      "english": "Do you have this in a different size?",
+      "portuguese": "Tem este noutra numeração?",
+      "transliteration": "Tem este noutra numeracao?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T14:46:20.376465"
+    },
+    {
+      "english": "Where can I try these on?",
+      "portuguese": "Onde posso experimentar isso?",
+      "transliteration": "Onde posso experimentar isso?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T14:46:20.376466"
     }
   ],
-  "last_updated": "2026-12-15T10:54:43.934664"
+  "last_updated": "2026-12-15T14:46:20.376468"
 }
