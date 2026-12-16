@@ -33341,7 +33341,28 @@
       "transliteration": "An-tes de fa-lar, kon-feh-ree oh tohm",
       "category": "Wisdom",
       "generated_at": "2026-12-16T06:40:25.260312"
+    },
+    {
+      "english": "Can you help me, please?",
+      "portuguese": "Você pode me ajudar, por favor?",
+      "transliteration": "Vo-sê po-de me aju-dar, por fa-vor?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T08:58:50.117764"
+    },
+    {
+      "english": "What time does it open?",
+      "portuguese": "Que horas abre?",
+      "transliteration": "Que ho-ras a-bre?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T08:58:50.117777"
+    },
+    {
+      "english": "Is there a bus going there?",
+      "portuguese": "Tem ônibus pra lá?",
+      "transliteration": "Tem ô-ni-bus pra lá?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T08:58:50.117778"
     }
   ],
-  "last_updated": "2026-12-16T06:40:25.260314"
+  "last_updated": "2026-12-16T08:58:50.117780"
 }
