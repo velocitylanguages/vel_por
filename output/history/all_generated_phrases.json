@@ -33383,7 +33383,28 @@
       "transliteration": "Se tra-var, fa-la mes-mo as-sim.",
       "category": "Motivation",
       "generated_at": "2026-12-16T18:00:49.517648"
+    },
+    {
+      "english": "I get up and make my bed.",
+      "portuguese": "Levanto, e arrumo a cama.",
+      "transliteration": "Levanto, e arrumo a cama",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T21:51:19.468680"
+    },
+    {
+      "english": "I grab a coffee before heading out.",
+      "portuguese": "Tomo um café antes de sair.",
+      "transliteration": "Tomo um café antes de sair",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T21:51:19.468696"
+    },
+    {
+      "english": "I have breakfast with my family.",
+      "portuguese": "Faço o café da manhã com a família.",
+      "transliteration": "Faço o café da manhã com a família",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T21:51:19.468698"
     }
   ],
-  "last_updated": "2026-12-16T18:00:49.517650"
+  "last_updated": "2026-12-16T21:51:19.468700"
 }
