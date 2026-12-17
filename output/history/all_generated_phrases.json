@@ -33467,7 +33467,28 @@
       "transliteration": "Não para, termina este passo.",
       "category": "Perseverance",
       "generated_at": "2026-12-17T18:31:16.707104"
+    },
+    {
+      "english": "Hi! How’s your day going?",
+      "portuguese": "Oi! Como está o seu dia?",
+      "transliteration": "Oi! Komu está o seu di-a?",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T22:57:24.474646"
+    },
+    {
+      "english": "Hey, how are things with you?",
+      "portuguese": "Ei, como vão as coisas por aí?",
+      "transliteration": "Ei, komu vãw as coizhas por ai?",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T22:57:24.474662"
+    },
+    {
+      "english": "Good afternoon, are you doing well?",
+      "portuguese": "Boa tarde, está tudo bem com você?",
+      "transliteration": "Boa tar-dji, está tuu-do bèm kom vo-sê?",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T22:57:24.474664"
     }
   ],
-  "last_updated": "2026-12-17T18:31:16.707106"
+  "last_updated": "2026-12-17T22:57:24.474666"
 }
