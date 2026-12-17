@@ -33404,7 +33404,28 @@
       "transliteration": "Faço o café da manhã com a família",
       "category": "Daily Routine",
       "generated_at": "2026-12-16T21:51:19.468698"
+    },
+    {
+      "english": "I feel nauseous, I need fresh air.",
+      "portuguese": "Estou com enjoo, preciso de ar fresco.",
+      "transliteration": "Estô com enjoo, precizo de ar frescu.",
+      "category": "Health",
+      "generated_at": "2026-12-17T01:00:32.461355"
+    },
+    {
+      "english": "My stomach is upset right now.",
+      "portuguese": "Minha barriga está ruim agora.",
+      "transliteration": "Minha barriga tá ruím agorá.",
+      "category": "Health",
+      "generated_at": "2026-12-17T01:00:32.461372"
+    },
+    {
+      "english": "I have a sore throat today.",
+      "portuguese": "Estou com dor de garganta hoje.",
+      "transliteration": "Estô com dor de garanta hoje.",
+      "category": "Health",
+      "generated_at": "2026-12-17T01:00:32.461373"
     }
   ],
-  "last_updated": "2026-12-16T21:51:19.468700"
+  "last_updated": "2026-12-17T01:00:32.461375"
 }
