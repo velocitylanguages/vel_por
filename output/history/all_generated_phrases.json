@@ -33509,7 +33509,28 @@
       "transliteration": "Sin-ta o cor-po, sem jul-gar.",
       "category": "Mindfulness",
       "generated_at": "2026-12-18T13:57:53.959171"
+    },
+    {
+      "english": "Your Portuguese sounds great, seriously.",
+      "portuguese": "O seu português está ótimo, de verdade.",
+      "transliteration": "Ô seu portu-guês tá ó-timo, de ver-da-de.",
+      "category": "Compliments",
+      "generated_at": "2026-12-18T18:13:05.121655"
+    },
+    {
+      "english": "Nice job, you’re improving fast.",
+      "portuguese": "Boa! Você está melhorando rápido.",
+      "transliteration": "Bo-a! Vo-cê tá me-lho-ran-do rá-pi-do.",
+      "category": "Compliments",
+      "generated_at": "2026-12-18T18:13:05.121669"
+    },
+    {
+      "english": "That was a perfect answer, wow.",
+      "portuguese": "Foi uma resposta perfeita, nossa.",
+      "transliteration": "Foi u-ma res-pos-ta per-fei-ta, nos-sa.",
+      "category": "Compliments",
+      "generated_at": "2026-12-18T18:13:05.121671"
     }
   ],
-  "last_updated": "2026-12-18T13:57:53.959173"
+  "last_updated": "2026-12-18T18:13:05.121673"
 }
