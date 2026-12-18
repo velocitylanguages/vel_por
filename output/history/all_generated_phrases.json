@@ -33530,7 +33530,28 @@
       "transliteration": "Foi u-ma res-pos-ta per-fei-ta, nos-sa.",
       "category": "Compliments",
       "generated_at": "2026-12-18T18:13:05.121671"
+    },
+    {
+      "english": "Thank you for being here with me.",
+      "portuguese": "Obrigado por estar aqui comigo.",
+      "transliteration": "Obrigado por estar a-kí comigo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:58:25.998640"
+    },
+    {
+      "english": "I’m grateful for this quiet, right now.",
+      "portuguese": "Sou grato por este silêncio, agora.",
+      "transliteration": "Sou gra-ti por es-te si-lên-siu, a-gor-a.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:58:25.998658"
+    },
+    {
+      "english": "Thanks for small help that matters.",
+      "portuguese": "Obrigado pela ajuda pequena que ajuda.",
+      "transliteration": "Obri-gá-do pe-la a-lu-da pe-que-na quei-a.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:58:25.998660"
     }
   ],
-  "last_updated": "2026-12-18T18:13:05.121673"
+  "last_updated": "2026-12-18T22:58:25.998662"
 }
