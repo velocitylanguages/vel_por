@@ -33488,7 +33488,28 @@
       "transliteration": "Boa tar-dji, está tuu-do bèm kom vo-sê?",
       "category": "Greetings",
       "generated_at": "2026-12-17T22:57:24.474664"
+    },
+    {
+      "english": "Breathe in, and soften your face.",
+      "portuguese": "Respire fundo, suavize o rosto.",
+      "transliteration": "Res-pi-re fun-do, su-a-vi-ze o ros-to.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T13:57:53.959153"
+    },
+    {
+      "english": "Breathe out, and let go a little.",
+      "portuguese": "Solte o ar, vai soltando um pouco.",
+      "transliteration": "Sol-te o ar, vai sol-tan-do um pou-co.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T13:57:53.959169"
+    },
+    {
+      "english": "Feel your body, without judging it.",
+      "portuguese": "Sinta o corpo, sem julgar.",
+      "transliteration": "Sin-ta o cor-po, sem jul-gar.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T13:57:53.959171"
     }
   ],
-  "last_updated": "2026-12-17T22:57:24.474666"
+  "last_updated": "2026-12-18T13:57:53.959173"
 }
