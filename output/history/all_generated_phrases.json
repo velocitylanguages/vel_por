@@ -33656,7 +33656,28 @@
       "transliteration": "PO-de-mos sen-TAR PER-tu da JA-ne-la",
       "category": "Restaurant",
       "generated_at": "2026-12-20T17:51:52.885028"
+    },
+    {
+      "english": "Hi there, I’m learning Portuguese with you.",
+      "portuguese": "Oi, estou aprendendo português com você.",
+      "transliteration": "Oi, estou aprendendo portu-guês com você.",
+      "category": "Introductions",
+      "generated_at": "2026-12-20T23:04:17.837984"
+    },
+    {
+      "english": "Good to see you, how’s everything?",
+      "portuguese": "Que bom te ver, como vai tudo?",
+      "transliteration": "Que bom te ver, como vai tudo?",
+      "category": "Introductions",
+      "generated_at": "2026-12-20T23:04:17.837998"
+    },
+    {
+      "english": "Hey! Let’s practice some everyday Portuguese.",
+      "portuguese": "Ei, vamos praticar português do dia a dia.",
+      "transliteration": "Ei, vamos praticar portu-guês do dia a dia.",
+      "category": "Introductions",
+      "generated_at": "2026-12-20T23:04:17.838000"
     }
   ],
-  "last_updated": "2026-12-20T17:51:52.885030"
+  "last_updated": "2026-12-20T23:04:17.838003"
 }
