@@ -33614,7 +33614,28 @@
       "transliteration": "Eu dou CONta des-te MOmen-to",
       "category": "Strength",
       "generated_at": "2026-12-19T22:25:56.534310"
+    },
+    {
+      "english": "Good morning, how are things with you?",
+      "portuguese": "Bom dia, como estão as coisas com você?",
+      "transliteration": "Bom dia, koo-moo estâo as koi-sas koo-VÔ-sê?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-20T13:26:12.858908"
+    },
+    {
+      "english": "Nice to see you again, what’s new?",
+      "portuguese": "Que bom te ver de novo, o que há?",
+      "transliteration": "Kê bom te ver de NO-vo, o que HÁ?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-20T13:26:12.858920"
+    },
+    {
+      "english": "How was your trip, did it go well?",
+      "portuguese": "E a viagem, correu tudo bem?",
+      "transliteration": "Ê a via-gêm, kor-REU tu-do BEM?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-20T13:26:12.858922"
     }
   ],
-  "last_updated": "2026-12-19T22:25:56.534313"
+  "last_updated": "2026-12-20T13:26:12.858924"
 }
