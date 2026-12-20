@@ -33635,7 +33635,28 @@
       "transliteration": "Ê a via-gêm, kor-REU tu-do BEM?",
       "category": "Small Talk",
       "generated_at": "2026-12-20T13:26:12.858922"
+    },
+    {
+      "english": "Good evening, we have a reservation.",
+      "portuguese": "Boa noite, temos uma reserva.",
+      "transliteration": "Boa NOITE, TEMOS uma REZER-va",
+      "category": "Restaurant",
+      "generated_at": "2026-12-20T17:51:52.885014"
+    },
+    {
+      "english": "Is there a table available for two?",
+      "portuguese": "Tem mesa para duas pessoas?",
+      "transliteration": "Tem MAI-za pra DU-as PES-soas",
+      "category": "Restaurant",
+      "generated_at": "2026-12-20T17:51:52.885027"
+    },
+    {
+      "english": "Could we sit near the window, please?",
+      "portuguese": "Podemos sentar perto da janela?",
+      "transliteration": "PO-de-mos sen-TAR PER-tu da JA-ne-la",
+      "category": "Restaurant",
+      "generated_at": "2026-12-20T17:51:52.885028"
     }
   ],
-  "last_updated": "2026-12-20T13:26:12.858924"
+  "last_updated": "2026-12-20T17:51:52.885030"
 }
