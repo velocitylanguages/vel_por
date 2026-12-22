@@ -33761,7 +33761,28 @@
       "transliteration": "Eu deixo o estresse pra lá, a-gó-ra.",
       "category": "Joy",
       "generated_at": "2026-12-22T15:03:13.534694"
+    },
+    {
+      "english": "Give me your phone number, please.",
+      "portuguese": "Me dá seu número de telefone, por favor.",
+      "transliteration": "Me dá seu número de telefone, por favor.",
+      "category": "Numbers",
+      "generated_at": "2026-12-22T19:58:14.006874"
+    },
+    {
+      "english": "What’s your number, exactly?",
+      "portuguese": "Qual é seu número, certinho?",
+      "transliteration": "Qual é seu número, certinho?",
+      "category": "Numbers",
+      "generated_at": "2026-12-22T19:58:14.006889"
+    },
+    {
+      "english": "Can you repeat the number again?",
+      "portuguese": "Você pode repetir o número de novo?",
+      "transliteration": "Você pode repetir o número de novo?",
+      "category": "Numbers",
+      "generated_at": "2026-12-22T19:58:14.006891"
     }
   ],
-  "last_updated": "2026-12-22T15:03:13.534695"
+  "last_updated": "2026-12-22T19:58:14.006893"
 }
