@@ -33803,7 +33803,28 @@
       "transliteration": "Es-pe-ra um pou-co, não for-ce.",
       "category": "Patience",
       "generated_at": "2026-12-22T23:56:21.531619"
+    },
+    {
+      "english": "Back at five, okay?",
+      "portuguese": "Volto às cinco, pode ser?",
+      "transliteration": "Volto às cínco, pode ser?",
+      "category": "Time",
+      "generated_at": "2026-12-23T14:56:46.395442"
+    },
+    {
+      "english": "I’ll meet you tomorrow afternoon.",
+      "portuguese": "Te encontro amanhã à tarde.",
+      "transliteration": "Te en-contro a-manhã à tar-de.",
+      "category": "Time",
+      "generated_at": "2026-12-23T14:56:46.395452"
+    },
+    {
+      "english": "Let’s talk now, it’s important.",
+      "portuguese": "Vamos conversar agora, é importante.",
+      "transliteration": "Va-mos con-ver-sar a-gor-a, é im-por-tan-te.",
+      "category": "Time",
+      "generated_at": "2026-12-23T14:56:46.395454"
     }
   ],
-  "last_updated": "2026-12-22T23:56:21.531621"
+  "last_updated": "2026-12-23T14:56:46.395456"
 }
