@@ -33845,7 +33845,28 @@
       "transliteration": "Vá por doiz kvar-téi-rõ-es, de-pois vi-re a es-kreh-dza.",
       "category": "Directions",
       "generated_at": "2026-12-23T19:39:15.100065"
+    },
+    {
+      "english": "I’ve got this, one word at a time.",
+      "portuguese": "Eu consigo, uma palavra por vez.",
+      "transliteration": "Eu con-sí-go, uma pa-la-vra por vez.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T23:49:06.558508"
+    },
+    {
+      "english": "Even if I freeze, I’ll continue.",
+      "portuguese": "Se eu travar, eu continuo.",
+      "transliteration": "Se eu tra-var, eu con-ti-nu-o.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T23:49:06.558522"
+    },
+    {
+      "english": "I’m okay, vou tentar de novo.",
+      "portuguese": "Tá tudo bem, vou tentar de novo.",
+      "transliteration": "Tá tu-do bem, vou ten-tar de no-vo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T23:49:06.558524"
     }
   ],
-  "last_updated": "2026-12-23T19:39:15.100067"
+  "last_updated": "2026-12-23T23:49:06.558526"
 }
