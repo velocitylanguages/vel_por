@@ -33782,7 +33782,28 @@
       "transliteration": "Você pode repetir o número de novo?",
       "category": "Numbers",
       "generated_at": "2026-12-22T19:58:14.006891"
+    },
+    {
+      "english": "Calm down, it will work out.",
+      "portuguese": "Calma, vai dar certo.",
+      "transliteration": "Ka-lma, vai dar cer-to.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T23:56:21.531605"
+    },
+    {
+      "english": "Just be patient, things take time.",
+      "portuguese": "Tenha paciência, as coisas demoram.",
+      "transliteration": "Te-nha pa-ciên-cia, as coi-sas de-mo-ram.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T23:56:21.531617"
+    },
+    {
+      "english": "Wait a little, don’t push it.",
+      "portuguese": "Espera um pouco, não force.",
+      "transliteration": "Es-pe-ra um pou-co, não for-ce.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T23:56:21.531619"
     }
   ],
-  "last_updated": "2026-12-22T19:58:14.006893"
+  "last_updated": "2026-12-22T23:56:21.531621"
 }
