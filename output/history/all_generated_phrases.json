@@ -33824,7 +33824,28 @@
       "transliteration": "Va-mos con-ver-sar a-gor-a, é im-por-tan-te.",
       "category": "Time",
       "generated_at": "2026-12-23T14:56:46.395454"
+    },
+    {
+      "english": "Walk straight ahead, then follow the signs.",
+      "portuguese": "Siga em frente, depois siga as placas.",
+      "transliteration": "Si-ga em freh-nti, de-pois si-ga as pla-ca(s).",
+      "category": "Directions",
+      "generated_at": "2026-12-23T19:39:15.100051"
+    },
+    {
+      "english": "Keep going, and turn right at the light.",
+      "portuguese": "Continue, vire à direita no semáforo.",
+      "transliteration": "Kon-ti-nue, vi-re a deh-rei-tcha no se-mah-fó-ru.",
+      "category": "Directions",
+      "generated_at": "2026-12-23T19:39:15.100064"
+    },
+    {
+      "english": "Go two blocks, then turn left.",
+      "portuguese": "Vá por dois quarteirões, depois vire à esquerda.",
+      "transliteration": "Vá por doiz kvar-téi-rõ-es, de-pois vi-re a es-kreh-dza.",
+      "category": "Directions",
+      "generated_at": "2026-12-23T19:39:15.100065"
     }
   ],
-  "last_updated": "2026-12-23T14:56:46.395456"
+  "last_updated": "2026-12-23T19:39:15.100067"
 }
