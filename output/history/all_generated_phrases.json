@@ -33908,7 +33908,28 @@
       "transliteration": "Eu deixo pra la, sem brigar",
       "category": "Forgiveness",
       "generated_at": "2026-12-24T19:36:06.285117"
+    },
+    {
+      "english": "Can you repeat that, please, teacher?",
+      "portuguese": "Pode repetir isso, por favor, professor?",
+      "transliteration": "Pode REPETIR isso, por favor, PROFEsor?",
+      "category": "School",
+      "generated_at": "2026-12-24T23:40:40.506785"
+    },
+    {
+      "english": "How do you spell this word?",
+      "portuguese": "Como se escreve esta palavra?",
+      "transliteration": "Ko-mo se EScreve esta PALA-vra?",
+      "category": "School",
+      "generated_at": "2026-12-24T23:40:40.506803"
+    },
+    {
+      "english": "I forgot my book at home.",
+      "portuguese": "Esqueci meu livro em casa.",
+      "transliteration": "Es-ke-CI meu LI-vro em KA-sa",
+      "category": "School",
+      "generated_at": "2026-12-24T23:40:40.506804"
     }
   ],
-  "last_updated": "2026-12-24T19:36:06.285119"
+  "last_updated": "2026-12-24T23:40:40.506806"
 }
