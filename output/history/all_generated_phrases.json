@@ -33866,7 +33866,28 @@
       "transliteration": "Tá tu-do bem, vou ten-tar de no-vo.",
       "category": "Confidence",
       "generated_at": "2026-12-23T23:49:06.558524"
+    },
+    {
+      "english": "Hope arrives, mesmo quando tudo trava.",
+      "portuguese": "A esperança chega, mesmo quando tudo trava.",
+      "transliteration": "A es-PE-ran-sa che-ga, mes-mo quan-do tu-do tra-va",
+      "category": "Hope",
+      "generated_at": "2026-12-24T14:53:48.829789"
+    },
+    {
+      "english": "Keep going, você consegue mais do que acha.",
+      "portuguese": "Segue em frente, você consegue mais do que acha.",
+      "transliteration": "Se-gue em fren-te, vo-cê con-se-gue mais do que a-CHA",
+      "category": "Hope",
+      "generated_at": "2026-12-24T14:53:48.829825"
+    },
+    {
+      "english": "It’s okay to restart, sem culpa.",
+      "portuguese": "Tudo bem recomeçar, sem culpa.",
+      "transliteration": "Tu-do bem re-CO-mE-çar, sem CUL-pa",
+      "category": "Hope",
+      "generated_at": "2026-12-24T14:53:48.829828"
     }
   ],
-  "last_updated": "2026-12-23T23:49:06.558526"
+  "last_updated": "2026-12-24T14:53:48.829830"
 }
