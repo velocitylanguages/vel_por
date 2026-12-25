@@ -33950,7 +33950,28 @@
       "transliteration": "Faz um pla-no, de-po-is co-me-ça pe-que-no.",
       "category": "Success",
       "generated_at": "2026-12-25T14:50:36.849953"
+    },
+    {
+      "english": "Hey, are you free for a quick call?",
+      "portuguese": "Ei, você pode falar agora?",
+      "transliteration": "Ei, voçê pode falar agora?",
+      "category": "Work",
+      "generated_at": "2026-12-25T19:23:04.898929"
+    },
+    {
+      "english": "I’ll review this and get back to you.",
+      "portuguese": "Vou revisar isso e te retorno.",
+      "transliteration": "Vou revisar isso e te retorno.",
+      "category": "Work",
+      "generated_at": "2026-12-25T19:23:04.898942"
+    },
+    {
+      "english": "Thanks, I really appreciate your help.",
+      "portuguese": "Obrigada, de verdade, pela ajuda.",
+      "transliteration": "Obrigada, de verdade, pela ajuda.",
+      "category": "Work",
+      "generated_at": "2026-12-25T19:23:04.898943"
     }
   ],
-  "last_updated": "2026-12-25T14:50:36.849955"
+  "last_updated": "2026-12-25T19:23:04.898944"
 }
