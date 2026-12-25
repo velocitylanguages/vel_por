@@ -33971,7 +33971,28 @@
       "transliteration": "Obrigada, de verdade, pela ajuda.",
       "category": "Work",
       "generated_at": "2026-12-25T19:23:04.898943"
+    },
+    {
+      "english": "I’m excited about what’s coming next.",
+      "portuguese": "Estou animado com o que vem aí.",
+      "transliteration": "Esh-TÓU a-NI-ma-do kÓM o ké vem-AÍ.",
+      "category": "Emotions",
+      "generated_at": "2026-12-25T23:30:54.235012"
+    },
+    {
+      "english": "I’m relieved it’s finally over.",
+      "portuguese": "Ufa, finalmente acabou.",
+      "transliteration": "U-fa, fi-NAU-men-te a-CA-bou.",
+      "category": "Emotions",
+      "generated_at": "2026-12-25T23:30:54.235023"
+    },
+    {
+      "english": "I’m calm, nothing worries me now.",
+      "portuguese": "Agora estou tranquilo, não me preocupo.",
+      "transliteration": "A-GÓ-ra es-TÓU tran-QUI-lo, nãu me pre-ocu-PO.",
+      "category": "Emotions",
+      "generated_at": "2026-12-25T23:30:54.235025"
     }
   ],
-  "last_updated": "2026-12-25T19:23:04.898944"
+  "last_updated": "2026-12-25T23:30:54.235027"
 }
