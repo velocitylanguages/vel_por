@@ -34034,7 +34034,28 @@
       "transliteration": "Pai, onde estãu os meus sapatos?",
       "category": "Family",
       "generated_at": "2026-12-26T18:13:37.338712"
+    },
+    {
+      "english": "Thank you for always listening to me.",
+      "portuguese": "Obrigado por me ouvir sempre.",
+      "transliteration": "Obrigado por me ouvir sempre.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T22:56:44.431797"
+    },
+    {
+      "english": "I’m really grateful to have you.",
+      "portuguese": "Sou muito grato por ter você.",
+      "transliteration": "Sou mui-to gra-tu por ter vo-cê.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T22:56:44.431812"
+    },
+    {
+      "english": "When you text, I feel less alone.",
+      "portuguese": "Quando você me manda mensagem, me sinto menos sozinho.",
+      "transliteration": "Quan-do vo-cê me man-da men-sagem, me sin-to mes ou me so-zi-nho.",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T22:56:44.431814"
     }
   ],
-  "last_updated": "2026-12-26T18:13:37.338714"
+  "last_updated": "2026-12-26T22:56:44.431817"
 }
