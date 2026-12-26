@@ -33992,7 +33992,28 @@
       "transliteration": "A-GÓ-ra es-TÓU tran-QUI-lo, nãu me pre-ocu-PO.",
       "category": "Emotions",
       "generated_at": "2026-12-25T23:30:54.235025"
+    },
+    {
+      "english": "Could I have a cappuccino, please?",
+      "portuguese": "Posso pedir um cappuccino, por favor?",
+      "transliteration": "Po-sou pe-DIR oo cap-pu-CI-no, por fa-VOR?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-26T14:15:09.054727"
+    },
+    {
+      "english": "Can I get it to go?",
+      "portuguese": "Você pode fazer pra viagem?",
+      "transliteration": "Vo-sê PO-de fa-ZER pra vi-a-JEM?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-26T14:15:09.054739"
+    },
+    {
+      "english": "Just water, please, no ice.",
+      "portuguese": "Quero água, só que sem gelo, por favor.",
+      "transliteration": "KE-ro AH-gua, só que se-m GEN-lo, por fa-VOR.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-26T14:15:09.054740"
     }
   ],
-  "last_updated": "2026-12-25T23:30:54.235027"
+  "last_updated": "2026-12-26T14:15:09.054742"
 }
