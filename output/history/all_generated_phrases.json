@@ -34013,7 +34013,28 @@
       "transliteration": "KE-ro AH-gua, só que se-m GEN-lo, por fa-VOR.",
       "category": "Coffee Shop",
       "generated_at": "2026-12-26T14:15:09.054740"
+    },
+    {
+      "english": "Hey, everyone, sit down and eat.",
+      "portuguese": "Ei, gente, sentem e vamos comer.",
+      "transliteration": "Ei, jente, śenten e vamus comer.",
+      "category": "Family",
+      "generated_at": "2026-12-26T18:13:37.338695"
+    },
+    {
+      "english": "Mom, I’m running late, sorry.",
+      "portuguese": "Mãe, tô atrasado, desculpa.",
+      "transliteration": "Mãe, tou atrasadu, desculpa.",
+      "category": "Family",
+      "generated_at": "2026-12-26T18:13:37.338710"
+    },
+    {
+      "english": "Dad, where are my shoes?",
+      "portuguese": "Pai, onde estão os meus sapatos?",
+      "transliteration": "Pai, onde estãu os meus sapatos?",
+      "category": "Family",
+      "generated_at": "2026-12-26T18:13:37.338712"
     }
   ],
-  "last_updated": "2026-12-26T14:15:09.054742"
+  "last_updated": "2026-12-26T18:13:37.338714"
 }
