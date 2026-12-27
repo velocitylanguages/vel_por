@@ -34076,7 +34076,28 @@
       "transliteration": "Sin-ta as maõns, re-la-xa a-go-ra.",
       "category": "Mindfulness",
       "generated_at": "2026-12-27T14:38:24.936921"
+    },
+    {
+      "english": "I need water right now, please.",
+      "portuguese": "Preciso de água, por favor.",
+      "transliteration": "Preciso de água, por favor.",
+      "category": "Health",
+      "generated_at": "2026-12-27T18:31:35.170575"
+    },
+    {
+      "english": "My mouth feels really dry.",
+      "portuguese": "Minha boca está bem seca.",
+      "transliteration": "Minha boca está bem seca.",
+      "category": "Health",
+      "generated_at": "2026-12-27T18:31:35.170586"
+    },
+    {
+      "english": "I’m feeling weak today.",
+      "portuguese": "Estou me sentindo fraco hoje.",
+      "transliteration": "Estou me sentindo fraco hoje.",
+      "category": "Health",
+      "generated_at": "2026-12-27T18:31:35.170588"
     }
   ],
-  "last_updated": "2026-12-27T14:38:24.936923"
+  "last_updated": "2026-12-27T18:31:35.170590"
 }
