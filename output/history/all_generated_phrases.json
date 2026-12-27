@@ -34097,7 +34097,28 @@
       "transliteration": "Estou me sentindo fraco hoje.",
       "category": "Health",
       "generated_at": "2026-12-27T18:31:35.170588"
+    },
+    {
+      "english": "Hello! Are you free for a chat?",
+      "portuguese": "Olá! Você tem um tempinho pra conversar?",
+      "transliteration": "Ola! Voce tem um tempinho pra conversAR?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T23:05:32.839843"
+    },
+    {
+      "english": "Hi there, ready for today?",
+      "portuguese": "Oi, pronto pra hoje?",
+      "transliteration": "Oi, pronto pra HO-je?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T23:05:32.839856"
+    },
+    {
+      "english": "Hey! How’s it going on your side?",
+      "portuguese": "E aí! Como está do seu lado?",
+      "transliteration": "E ai! Como esta do seu LA-do?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T23:05:32.839858"
     }
   ],
-  "last_updated": "2026-12-27T18:31:35.170590"
+  "last_updated": "2026-12-27T23:05:32.839859"
 }
