@@ -34118,7 +34118,28 @@
       "transliteration": "E ai! Como esta do seu LA-do?",
       "category": "Greetings",
       "generated_at": "2026-12-27T23:05:32.839858"
+    },
+    {
+      "english": "Tell me, você está bem?",
+      "portuguese": "Me diz, você está bem?",
+      "transliteration": "Me diz, uo-ê está bém?",
+      "category": "Love",
+      "generated_at": "2026-12-28T17:54:08.370868"
+    },
+    {
+      "english": "I miss you, even during busy days.",
+      "portuguese": "Sinto sua falta, mesmo nos dias corridos.",
+      "transliteration": "Sinto su-a fa-lta, mes-mo nus di-as kor-ri-dos.",
+      "category": "Love",
+      "generated_at": "2026-12-28T17:54:08.370885"
+    },
+    {
+      "english": "Just seeing you makes me happy.",
+      "portuguese": "Só de te ver, eu fico feliz.",
+      "transliteration": "Só di tê ver, eu fi-co fe-liz.",
+      "category": "Love",
+      "generated_at": "2026-12-28T17:54:08.370888"
     }
   ],
-  "last_updated": "2026-12-27T23:05:32.839859"
+  "last_updated": "2026-12-28T17:54:08.370890"
 }
