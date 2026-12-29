@@ -34160,7 +34160,28 @@
       "transliteration": "Di- ga o que vo-cê te-me, e si-ga mes-mo as-sim.",
       "category": "Self Improvement",
       "generated_at": "2026-12-28T23:26:58.992488"
+    },
+    {
+      "english": "Where’s the checkout, please?",
+      "portuguese": "Onde ficam as caixas, por favor?",
+      "transliteration": "On-dji fa-cem as kai-shas, por fa-voar?",
+      "category": "Shopping",
+      "generated_at": "2026-12-29T02:33:28.661725"
+    },
+    {
+      "english": "Do you have it in white?",
+      "portuguese": "Tem esta opção em branco?",
+      "transliteration": "Tem es-ta o-poo-sao em bran-koo?",
+      "category": "Shopping",
+      "generated_at": "2026-12-29T02:33:28.661742"
+    },
+    {
+      "english": "Is there a discount today?",
+      "portuguese": "Tem desconto hoje?",
+      "transliteration": "Tem des-con-tso zho-je?",
+      "category": "Shopping",
+      "generated_at": "2026-12-29T02:33:28.661744"
     }
   ],
-  "last_updated": "2026-12-28T23:26:58.992490"
+  "last_updated": "2026-12-29T02:33:28.661746"
 }
