@@ -34244,7 +34244,28 @@
       "transliteration": "Como chego ao centro da cidade?",
       "category": "Travel",
       "generated_at": "2026-12-30T00:54:53.801090"
+    },
+    {
+      "english": "Relax your shoulders, keep going.",
+      "portuguese": "Relaxe os ombros e siga em frente.",
+      "transliteration": "Re-lá-zhi os Ô-bros e si-ga em fren-te.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T15:15:45.177851"
+    },
+    {
+      "english": "Pause, then answer with patience.",
+      "portuguese": "Pausa, depois responde com paciência.",
+      "transliteration": "Pau-za, de-pois res-pon-de com pa-ciên-cia.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T15:15:45.177864"
+    },
+    {
+      "english": "Breathe slowly, you’ve got time.",
+      "portuguese": "Respira devagar, você tem tempo.",
+      "transliteration": "Res-pi-ra de-va-gar, vo-cê tem tem-po.",
+      "category": "Purpose",
+      "generated_at": "2026-12-30T15:15:45.177865"
     }
   ],
-  "last_updated": "2026-12-30T00:54:53.801092"
+  "last_updated": "2026-12-30T15:15:45.177867"
 }
