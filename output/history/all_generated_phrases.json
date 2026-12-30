@@ -34223,7 +34223,28 @@
       "transliteration": "Vo-cê es-tá me-lho-ran-do, não du-vi-de.",
       "category": "Motivation",
       "generated_at": "2026-12-29T20:53:14.296351"
+    },
+    {
+      "english": "Which platform does the bus depart from?",
+      "portuguese": "De qual plataforma sai o ônibus?",
+      "transliteration": "De qual plataforma sai o onibus?",
+      "category": "Travel",
+      "generated_at": "2026-12-30T00:54:53.801074"
+    },
+    {
+      "english": "I'd like to buy a day pass, please.",
+      "portuguese": "Queria comprar um passe diário, por favor.",
+      "transliteration": "Queria comprar um passe diario, por favor.",
+      "category": "Travel",
+      "generated_at": "2026-12-30T00:54:53.801089"
+    },
+    {
+      "english": "How do I get to the city center?",
+      "portuguese": "Como chego ao centro da cidade?",
+      "transliteration": "Como chego ao centro da cidade?",
+      "category": "Travel",
+      "generated_at": "2026-12-30T00:54:53.801090"
     }
   ],
-  "last_updated": "2026-12-29T20:53:14.296353"
+  "last_updated": "2026-12-30T00:54:53.801092"
 }
