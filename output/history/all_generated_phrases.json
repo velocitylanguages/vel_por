@@ -34328,7 +34328,28 @@
       "transliteration": "Solta os ombros, segue em frente.",
       "category": "Strength",
       "generated_at": "2026-12-31T15:25:19.643117"
+    },
+    {
+      "english": "Keep going, even when it's slow.",
+      "portuguese": "Vai, mesmo devagar, continua.",
+      "transliteration": "Vai, mes-mo de-va-gar, con-ti-nua",
+      "category": "Perseverance",
+      "generated_at": "2026-12-31T20:37:11.235389"
+    },
+    {
+      "english": "Small wins count more than you think.",
+      "portuguese": "Pequenas vitórias contam, de verdade.",
+      "transliteration": "Pe-que-nas vi-tó-rias con-tam, de ver-da-de",
+      "category": "Perseverance",
+      "generated_at": "2026-12-31T20:37:11.235404"
+    },
+    {
+      "english": "Don’t wait for motivation, act.",
+      "portuguese": "Não espera motivação, faz agora.",
+      "transliteration": "Não es-pe-ra mo-ti-va-ção, faz a-go-ra",
+      "category": "Perseverance",
+      "generated_at": "2026-12-31T20:37:11.235406"
     }
   ],
-  "last_updated": "2026-12-31T15:25:19.643120"
+  "last_updated": "2026-12-31T20:37:11.235407"
 }
