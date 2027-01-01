@@ -34391,7 +34391,28 @@
       "transliteration": "Dei-xe os om-brus cai-rem, só um pou-co.",
       "category": "Balance",
       "generated_at": "2027-01-01T15:52:57.756304"
+    },
+    {
+      "english": "I smile, and everything feels softer.",
+      "portuguese": "Eu sorrio, e tudo fica mais leve.",
+      "transliteration": "Eu soHRiu, ee TUDdu fica mais LEV-ji",
+      "category": "Joy",
+      "generated_at": "2027-01-01T20:56:15.180262"
+    },
+    {
+      "english": "I take a breath, I reset.",
+      "portuguese": "Dou uma respirada, e recomeço.",
+      "transliteration": "DAw uma res-pi-RA-da, ee re-KOM-ço",
+      "category": "Joy",
+      "generated_at": "2027-01-01T20:56:15.180277"
+    },
+    {
+      "english": "Music on, my worries fade fast.",
+      "portuguese": "Coloco música, e as preocupações somem.",
+      "transliteration": "Ko-Lo-ku mu-SEE-ka, ee as pre-o-ku-PA-ções SO-mem",
+      "category": "Joy",
+      "generated_at": "2027-01-01T20:56:15.180279"
     }
   ],
-  "last_updated": "2027-01-01T15:52:57.756307"
+  "last_updated": "2027-01-01T20:56:15.180281"
 }
