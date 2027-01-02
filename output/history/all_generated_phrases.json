@@ -34454,7 +34454,28 @@
       "transliteration": "O que você re-comen-da por a-qui",
       "category": "Food",
       "generated_at": "2027-01-02T14:35:15.468418"
+    },
+    {
+      "english": "Great job, your pronunciation is getting clearer.",
+      "portuguese": "Boa, sua pronúncia está ficando mais clara.",
+      "transliteration": "Bô-a, sua pronún-sia es-tá fi-can-do mais cla-ra.",
+      "category": "Compliments",
+      "generated_at": "2027-01-02T19:00:22.586531"
+    },
+    {
+      "english": "That sounded really natural, well done.",
+      "portuguese": "Soou bem natural, parabéns.",
+      "transliteration": "So-ou bem na-tu-ral, pa-ra-béns.",
+      "category": "Compliments",
+      "generated_at": "2027-01-02T19:00:22.586545"
+    },
+    {
+      "english": "You’re speaking Portuguese so smoothly.",
+      "portuguese": "Você fala português com muita fluidez.",
+      "transliteration": "Você fa-la por-tu-guês com mui-ta flui-dez.",
+      "category": "Compliments",
+      "generated_at": "2027-01-02T19:00:22.586546"
     }
   ],
-  "last_updated": "2027-01-02T14:35:15.468421"
+  "last_updated": "2027-01-02T19:00:22.586548"
 }
