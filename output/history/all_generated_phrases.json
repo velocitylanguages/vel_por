@@ -34433,7 +34433,28 @@
       "transliteration": "Tu-do bem pau-zar, kon-tin-ua.",
       "category": "Inspiration",
       "generated_at": "2027-01-02T00:51:48.848832"
+    },
+    {
+      "english": "I'm craving something spicy today.",
+      "portuguese": "Tô com vontade de algo picante hoje.",
+      "transliteration": "Toh com vontade de algo pi-cante hoje",
+      "category": "Food",
+      "generated_at": "2027-01-02T14:35:15.468396"
+    },
+    {
+      "english": "Can I have the bill, please?",
+      "portuguese": "Pode me trazer a conta, por favor?",
+      "transliteration": "Pode me trazer a con-ta, por favo(r)",
+      "category": "Food",
+      "generated_at": "2027-01-02T14:35:15.468416"
+    },
+    {
+      "english": "What do you recommend here?",
+      "portuguese": "O que você recomenda por aqui?",
+      "transliteration": "O que você re-comen-da por a-qui",
+      "category": "Food",
+      "generated_at": "2027-01-02T14:35:15.468418"
     }
   ],
-  "last_updated": "2027-01-02T00:51:48.848834"
+  "last_updated": "2027-01-02T14:35:15.468421"
 }
